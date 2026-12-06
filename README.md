@@ -3,8 +3,6 @@
 Projet Big Data basé sur **Hadoop (HDFS + MapReduce)** et **Python**, déployé avec **Docker Compose**.
 Il traite des données de candidats (notes, choix de filières, rangs) afin de calculer des classements et des statistiques par filière.
 
-> ⚠️ Les passages marqués `À adapter` sont à ajuster selon le contenu exact de ton code et de tes fichiers.
-
 ---
 
 ## 📑 Sommaire
@@ -31,8 +29,6 @@ Il traite des données de candidats (notes, choix de filières, rangs) afin de c
   - le classement (rang) des candidats ;
   - l'affectation des candidats aux filières selon leurs choix et leur rang ;
   - des statistiques par filière (nombre de candidats, moyenne, etc.).
-
-*(À adapter selon les traitements réellement implémentés.)*
 
 ---
 
@@ -186,7 +182,6 @@ hdfs dfs -get /output/resultat ./resultats
 
 ## 👥 Auteurs
 
-- Prénom NOM — *rôle / contribution*
-- Prénom NOM — *rôle / contribution*
+fatoumata bah
 
-Projet réalisé dans le cadre de : *(module / école / année universitaire)*
+Projet réalisé dans le cadre de : devoir d'école 
